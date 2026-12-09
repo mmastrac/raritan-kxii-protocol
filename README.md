@@ -28,3 +28,7 @@ This repository contains no vendor code. The test vectors are video messages car
 ## Disclaimer
 
 This is independent interoperability work, not affiliated with or endorsed by Raritan. Raritan and Dominion are trademarks of their respective owner. The description may be wrong or incomplete for other models, firmware versions or settings.
+
+## License
+
+MIT; see [LICENSE](LICENSE). This covers the spec, the reference decoder and the test vectors.
