@@ -1,6 +1,6 @@
 # Dominion KX II video stream
 
-This describes the video half of a Raritan Dominion KX II remote console session: the messages the KVM sends to the client after the session is set up, and the LRLE codec they use to draw the screen. It covers what a decoder needs to turn a captured stream into frames. The handshake, authentication and the client-to-server messages (keyboard, mouse, settings) are out of scope.
+This describes the video half of a Raritan Dominion KX II remote console session: the messages the KVM sends to the client after the session is set up, and the LRLE codec they use to draw the screen. It covers what a decoder needs to turn a captured stream into frames. The handshake, authentication and the client-to-server messages are out of scope here; [KEYBOARD.md](KEYBOARD.md) covers the keyboard messages.
 
 Everything here was checked against captures from a KX2-432 (see [Validation](#validation)). Where a statement comes only from the vendor client's behavior and was not exercised by the captures, it says so.
 
